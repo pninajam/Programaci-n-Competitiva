@@ -1,2 +1,2 @@
 # Programaci-n-Competitiva
-5 ejrcicios 
+5 ejercicios 
